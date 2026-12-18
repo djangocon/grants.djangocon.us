@@ -3,7 +3,7 @@ name = "grorg"
 version = "2026.12.1"
 description = "DjangoCon US Grant Organization"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
     "blessed",
     "bumpver",
@@ -11,7 +11,7 @@ dependencies = [
     "django-health-check",
     "django-q2",
     "django-tailwind-cli",
-    "django<6.0",
+    "django>=6.1,<6.2",
     "django-prodserver[gunicorn]",
     "environs[django]",
     "psycopg[binary]",
@@ -71,7 +71,7 @@ ignore = ["E501", "E741"]
 line-length = 120
 per-file-ignores = {}
 select = ["E", "F"]
-target-version = "py311"
+target-version = "py314"
 unfixable = []
 
 [tool.uv]
