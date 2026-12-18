@@ -1,14 +1,14 @@
 {% extends "base.html" %}
 
-{% block whole_title %}Grorg{% endblock %}
+{% block whole_title %}DjangoCon US Grants{% endblock %}
 
 {% block content %}
     <div class="max-w-3xl">
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">Welcome to Grorg</h2>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Welcome to DjangoCon US Grants</h2>
         <p class="text-lg text-gray-600 mb-6">
             This is the semi-experimental system to help manage grant applications.
-            Please report problems in <a href="https://github.com/djangocon/grorg/issues" class="text-emerald-600 hover:text-emerald-800 underline">GitHub Issues</a>
-            or ask questions in <a href="https://github.com/djangocon/grorg/discussions" class="text-emerald-600 hover:text-emerald-800 underline">GitHub Discussions</a>.
+            Please report problems in <a href="https://github.com/djangocon/grants.djangocon.us/issues" class="text-emerald-600 hover:text-emerald-800 underline">GitHub Issues</a>
+            or ask questions in <a href="https://github.com/djangocon/grants.djangocon.us/discussions" class="text-emerald-600 hover:text-emerald-800 underline">GitHub Discussions</a>.
         </p>
 
         {% if user.is_authenticated %}

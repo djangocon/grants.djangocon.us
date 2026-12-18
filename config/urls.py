@@ -10,7 +10,7 @@ from config.views import favicon
 from grants.views import bulk_load, program
 from users import views as users
 
-admin_header = f"Grorg v{__version__}"
+admin_header = f"DjangoCon US Grants v{__version__}"
 admin.site.enable_nav_sidebar = False
 admin.site.site_header = admin_header
 admin.site.site_title = admin_header
