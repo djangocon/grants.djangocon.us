@@ -6,7 +6,7 @@ from django.urls import include
 from django.urls import path
 
 from config import __version__
-from config.views import favicon
+from config.views import favicon, version_txt
 from grants.views import bulk_load, program
 from users import views as users
 
@@ -18,6 +18,7 @@ admin.site.site_title = admin_header
 urlpatterns = [
     path("health/", include("health_check.urls")),
     path("favicon.ico", favicon),
+    path("version.txt", version_txt),
     path("", program.index, name="index"),
     path("accounts/", include("allauth.urls")),
     # path("login/", auth.views.LoginView.as_view(template_name="login.html")),

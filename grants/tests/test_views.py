@@ -6,6 +6,16 @@ from model_bakery import baker
 from grants.models import Applicant, Program, Score
 
 
+class TestVersionTxtView:
+    def test_returns_plain_text_version(self, client):
+        from config import __version__
+
+        response = client.get("/version.txt")
+        assert response.status_code == 200
+        assert response["Content-Type"].startswith("text/plain")
+        assert response.content.decode() == __version__
+
+
 class TestIndexView:
     def test_homepage_returns_200(self, client, db):
         response = client.get("/")
