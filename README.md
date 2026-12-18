@@ -1,6 +1,6 @@
-# Grorg
+# DjangoCon US Grants
 
-A semi-experimental platform for managing grant applications.
+The DjangoCon US platform for managing grant applications: create grant programs, collect applications, and coordinate reviewer scoring.
 
 ## Getting Started
 
@@ -73,13 +73,13 @@ If you don't have Just installed:
 
 ## Deployment
 
-Deployments happen automatically when changes are pushed to the `main` branch via GitHub Actions.
+On every push to `main`, GitHub Actions runs the tests, bumps the version (bumpver, CalVer) and force-pushes `main` to the `production` branch, which Coolify deploys.
 
-Production URL: https://grorg.defna.org
+Production URL: https://grants.defna.org (the running version is at [`/version.txt`](https://grants.defna.org/version.txt))
 
 ## Architecture
 
-- **Backend**: Django 5.2 with Python 3.13
+- **Backend**: Django 6.1 with Python 3.14
 - **Database**: PostgreSQL
 - **Task Queue**: django-q2 for background processing
 - **Frontend**: Tailwind CSS
@@ -92,9 +92,9 @@ Production URL: https://grorg.defna.org
 
 1. Go to GitHub → Settings → Developer settings → OAuth Apps → **New OAuth App**
 2. Fill in:
-   - **Application name**: Grorg (or your app name)
-   - **Homepage URL**: `https://grorg.defna.org`
-   - **Authorization callback URL**: `https://grorg.defna.org/accounts/github/login/callback/`
+   - **Application name**: DjangoCon US Grants (or your app name)
+   - **Homepage URL**: `https://grants.defna.org`
+   - **Authorization callback URL**: `https://grants.defna.org/accounts/github/login/callback/`
 3. Click **Register application**
 4. Copy the **Client ID**
 5. Click **Generate a new client secret** and copy it
@@ -114,12 +114,12 @@ Production URL: https://grorg.defna.org
 ### 3. Verify Site Configuration
 
 In Django Admin → Sites, ensure the site with ID 1 has:
-- **Domain name**: `grorg.defna.org`
-- **Display name**: Grorg (or similar)
+- **Domain name**: `grants.defna.org`
+- **Display name**: DjangoCon US Grants (or similar)
 
 ## Want to use ours?
 
-File an issue https://github.com/djangocon/grorg/issues and we can build a program ID for your event.
+File an issue https://github.com/djangocon/grants.djangocon.us/issues and we can build a program ID for your event.
 
 ## Kudos
 
